@@ -11,12 +11,16 @@ I have a mild fascination with custom license plates. I don't have one myself, b
 My interest in the subject was renewed this month when I came upon [God Only Knows: A Field Guide to California Vanity Plates](https://www.jessalynaaland.com/god-only-knows/). I discovered this little self-published booklet at the [Current Editions booth](https://www.currenteditions.biz/) at the [Small Press Book Bazaar](https://www.thelab.org/projects/2026/12/5/small-press-book-bazaar) at [The Lab](https://www.thelab.org/) in San Francisco.
 
 <figure class="breakout">
-  <img src="/vanity-plates/god-only-knows-utopians.jpg" alt="An open copy of God Only Knows held in one hand. One page shows a photo of people outside a wooden storefront. The other shows a grid of California plates: PWR2PPL, 4THEPPL, ACT UP, GOUNION, TAXRICH, UBI4ALL, MAYDAY, STRIKE, LIBCOM and EATRICH." width="2000" height="1500">
+  <a href="https://www.jessalynaaland.com/god-only-knows/">
+    <img src="/vanity-plates/god-only-knows-utopians.jpg" alt="An open copy of God Only Knows held in one hand. One page shows a photo of people outside a wooden storefront. The other shows a grid of California plates: PWR2PPL, 4THEPPL, ACT UP, GOUNION, TAXRICH, UBI4ALL, MAYDAY, STRIKE, LIBCOM and EATRICH." width="2000" height="1500">
+  </a>
   <figcaption><a href="https://www.jessalynaaland.com/god-only-knows/">God Only Knows</a> is sorted by themes. Here are some samples from "Utopians".</figcaption>
 </figure>
 
 <figure class="breakout">
-  <img src="/vanity-plates/current-editions-books.jpg" alt="Three zines on a wooden table: Data Centers, God Only Knows: A Field Guide to California Vanity Plates, and Toxic Lagoons: America's Superfund Sites." width="2000" height="1057">
+  <a href="https://www.currenteditions.biz/">
+    <img src="/vanity-plates/current-editions-books.jpg" alt="Three zines on a wooden table: Data Centers, God Only Knows: A Field Guide to California Vanity Plates, and Toxic Lagoons: America's Superfund Sites." width="2000" height="1057">
+  </a>
   <figcaption>A handful of delightful zines I've picked up from <a href="https://www.currenteditions.biz/">Current Editions</a>.</figcaption>
 </figure>
 
