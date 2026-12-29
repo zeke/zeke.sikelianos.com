@@ -1,13 +1,13 @@
 {
   "siteUrl": "https://zeke.sikelianos.com",
   "model": "default",
-  "generatedAt": "2026-12-29T01:14:30.373Z",
+  "generatedAt": "2026-12-29T01:26:11.784Z",
   "repoUrl": "https://github.com/zeke/slop-detector",
-  "totalPages": 53,
-  "totalWords": 83418,
-  "fractionAi": 0.028306296812684588,
-  "fractionAiAssisted": 0,
-  "fractionHuman": 0.9716937034799153,
+  "totalPages": 54,
+  "totalWords": 83570,
+  "fractionAi": 0.030035383466386446,
+  "fractionAiAssisted": 1.5688656620171235e-30,
+  "fractionHuman": 0.9699646163927506,
   "pages": [
     {
       "path": "/driving-chrome-with-an-agent",
@@ -53,12 +53,12 @@
       "slug": "solitaire",
       "url": "https://zeke.sikelianos.com/solitaire",
       "title": "Winning at Solitaire",
-      "wordCount": 819,
+      "wordCount": 790,
       "headline": "AI Detected",
-      "fractionAi": 0.6583011746406555,
-      "fractionAiAssisted": 0,
-      "fractionHuman": 0.34169885516166687,
-      "checkedAt": "2026-08-19T03:31:06.501Z",
+      "fractionAi": 0.8708240389823914,
+      "fractionAiAssisted": 1.2521827145365998e-28,
+      "fractionHuman": 0.12917594611644745,
+      "checkedAt": "2026-12-29T01:26:11.757Z",
       "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/solitaire.md"
     },
     {
@@ -73,6 +73,19 @@
       "fractionHuman": 0.5775899291038513,
       "checkedAt": "2026-08-19T03:31:06.501Z",
       "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/livias-art-show.md"
+    },
+    {
+      "path": "/slop-detection",
+      "slug": "slop-detection",
+      "url": "https://zeke.sikelianos.com/slop-detection",
+      "title": "Slop Detection",
+      "wordCount": 603,
+      "headline": "Human Written",
+      "fractionAi": 7.153055576733812e-27,
+      "fractionAiAssisted": 5.337921878338246e-29,
+      "fractionHuman": 1,
+      "checkedAt": "2026-12-29T01:26:11.757Z",
+      "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/slop-detection.md"
     },
     {
       "path": "/vanity-plates",
@@ -255,6 +268,19 @@
       "fractionHuman": 1,
       "checkedAt": "2026-08-19T03:31:06.501Z",
       "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/dial-a-repo.md"
+    },
+    {
+      "path": "/eager-beaver",
+      "slug": "eager-beaver",
+      "url": "https://zeke.sikelianos.com/eager-beaver",
+      "title": "Eager Beaver",
+      "wordCount": 422,
+      "headline": "Human Written",
+      "fractionAi": 0,
+      "fractionAiAssisted": 0,
+      "fractionHuman": 1,
+      "checkedAt": "2026-12-29T01:26:11.757Z",
+      "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/eager-beaver.md"
     },
     {
       "path": "/electron-nativefier",
@@ -567,19 +593,6 @@
       "fractionHuman": 1,
       "checkedAt": "2026-08-19T03:31:06.501Z",
       "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/semver.io.md"
-    },
-    {
-      "path": "/slop-detection",
-      "slug": "slop-detection",
-      "url": "https://zeke.sikelianos.com/slop-detection",
-      "title": "Slop Detection",
-      "wordCount": 844,
-      "headline": "Human Written",
-      "fractionAi": 0,
-      "fractionAiAssisted": 0,
-      "fractionHuman": 1,
-      "checkedAt": "2026-08-24T04:40:39.722Z",
-      "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/slop-detection.md"
     },
     {
       "path": "/solresol",
