@@ -1,13 +1,13 @@
 {
   "siteUrl": "https://zeke.sikelianos.com",
   "model": "default",
-  "generatedAt": "2026-08-24T04:40:48.394Z",
+  "generatedAt": "2026-12-29T01:14:30.373Z",
   "repoUrl": "https://github.com/zeke/slop-detector",
-  "totalPages": 52,
-  "totalWords": 82828,
-  "fractionAi": 0.028507928086160754,
+  "totalPages": 53,
+  "totalWords": 83418,
+  "fractionAi": 0.028306296812684588,
   "fractionAiAssisted": 0,
-  "fractionHuman": 0.9714920722085234,
+  "fractionHuman": 0.9716937034799153,
   "pages": [
     {
       "path": "/driving-chrome-with-an-agent",
@@ -73,6 +73,19 @@
       "fractionHuman": 0.5775899291038513,
       "checkedAt": "2026-08-19T03:31:06.501Z",
       "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/livias-art-show.md"
+    },
+    {
+      "path": "/vanity-plates",
+      "slug": "vanity-plates",
+      "url": "https://zeke.sikelianos.com/vanity-plates",
+      "title": "Vanity Plates",
+      "wordCount": 590,
+      "headline": "Human Written",
+      "fractionAi": 5.927492504093976e-42,
+      "fractionAiAssisted": 0,
+      "fractionHuman": 1,
+      "checkedAt": "2026-12-29T01:14:30.231Z",
+      "dataUrl": "https://github.com/zeke/slop-detector/blob/main/results/pages/vanity-plates.md"
     },
     {
       "path": "/acrophonics",
