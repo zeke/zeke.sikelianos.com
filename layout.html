@@ -87,8 +87,13 @@
 
   <article>
     <div class="page__content">
-      {% if page.show_thumbnail and page.images.thumbnail %}
-        <img class="page__hero-thumbnail" src="{{page.images.thumbnail.href}}" alt="{{page.title}}"{% if page.images.thumbnail.width %} width="{{page.images.thumbnail.width}}" height="{{page.images.thumbnail.height}}"{% endif %}>
+      {% if page.images.hero %}
+        {% assign heroImage = page.images.hero %}
+      {% else %}
+        {% assign heroImage = page.images.thumbnail %}
+      {% endif %}
+      {% if page.show_thumbnail and heroImage %}
+        <img class="page__hero-thumbnail" src="{{heroImage.href}}" alt="{{page.title}}"{% if heroImage.width %} width="{{heroImage.width}}" height="{{heroImage.height}}"{% endif %}>
       {% endif %}
       <header>
         <h1 class="page__title">{{page.title}}</h1>

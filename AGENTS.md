@@ -52,6 +52,7 @@ Plain CSS, no build step. Edit files directly under `styles/`.
 
 - The homepage uses `.card-gallery` and an auto-fit CSS grid, capped at three columns. Cards fill the available width with `--card-gutter-width` gaps; keep it independent of `.main-column` viewport breakpoints.
 
+- Videos and iframes that are direct children of page content break out of the text column (up to 1000px). To widen a captioned image or video, use `<figure class="breakout">`; other images stay at text-column width.
 - Entry point: `styles/index.css`, which uses native `@import` to pull in `variables.css`, `theme.css`, `util.css`, `base.css`, `styles/components/*.css`, `styles/third-party/tipsy.css`, and `print.css`.
 - Design tokens live in `styles/variables.css` (sizes, fonts) and `styles/theme.css` (light/dark colors) as CSS custom properties (`--color-*`, `--card-width`, etc). Prefer adding new tokens there over hardcoding values.
 - CSS custom properties don't work inside `@media` conditions, so breakpoint values (`480px`, `1080px`, `720px`, `360px`) are hardcoded at each `@media` usage site. See the comment at the top of `variables.css` for what they correspond to, and keep them in sync if the underlying tokens change.
@@ -65,6 +66,10 @@ Every content page should have a `thumbnail.jpg` or `thumbnail.png` in its direc
 - Aspect ratio: 4:3
 - Preferred size: 1200x900 (minimum for social/chat link previews — Google Chat, Slack, etc. ignore images below ~800px wide)
 - Use ImageMagick to resize/crop: `magick input.jpg -resize 1200x900^ -gravity center -extent 1200x900 thumbnail.jpg`
+
+## Hero images
+
+A page with `show_thumbnail: true` shows its thumbnail at the top of the page. If the page directory has a `hero.{jpg,png}`, `layout.html` shows that instead, while the homepage card and social image still use the thumbnail. Use this when the page header and the card need different images (e.g. a transparent graphic on the page, a photo on the card).
 
 ## OpenGraph images
 
@@ -82,6 +87,7 @@ Files too large for git (videos, large images, etc.) are hosted on a public R2 b
 - Bucket: `zeke-assets`
 - Public URL: https://assets.zeke.sikelianos.com
 - Upload script: `script/upload-asset <local-file> <destination-path>`
+- If the upload fails with 403, run it with `env -u CLOUDFLARE_API_KEY -u CLOUDFLARE_SUPERTOKEN CLOUDFLARE_API_TOKEN="$CLOUDFLARE_API_TOKEN_PERSONAL_SIKELIANOS" CLOUDFLARE_ACCOUNT_ID="$CLOUDFLARE_ACCOUNT_ID_PERSONAL_SIKELIANOS"`. Wrangler's cached account and your OAuth login can't write to `zeke-assets`.
 - Example: `script/upload-asset ~/Desktop/video.mp4 my-page/video.mp4`
 - Convention: R2 paths mirror the content directory structure (`<page-slug>/<filename>`)
 - Reference the public URL directly in markdown `<video>` or `<img>` tags

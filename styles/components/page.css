@@ -90,6 +90,15 @@ a.org-avatar img {
   margin-bottom: 3rem;
 }
 
+/* Same look for a video or image inside a breakout figure, e.g. one with a caption */
+.page__content > figure.breakout > video,
+.page__content > figure.breakout > img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px var(--color-shadow);
+}
+
 /* Add consistent horizontal padding for all screen sizes */
 .page__content {
   padding-left: 20px;
