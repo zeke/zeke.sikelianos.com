@@ -97,8 +97,13 @@ a.org-avatar img {
 }
 
 /* Same look for a video or image inside a breakout figure, e.g. one with a caption */
+.page__content > figure.breakout > a {
+  display: block;
+}
+
 .page__content > figure.breakout > video,
-.page__content > figure.breakout > img {
+.page__content > figure.breakout > img,
+.page__content > figure.breakout > a > img {
   display: block;
   width: 100%;
   border-radius: 8px;
