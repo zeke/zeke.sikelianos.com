@@ -93,7 +93,7 @@
         {% assign heroImage = page.images.thumbnail %}
       {% endif %}
       {% if page.show_thumbnail and heroImage %}
-        <img class="page__hero-thumbnail" src="{{heroImage.href}}" alt="{{page.title}}"{% if heroImage.width %} width="{{heroImage.width}}" height="{{heroImage.height}}"{% endif %}>
+        <img class="page__hero-thumbnail{% if page.images.hero %} page__hero-thumbnail--plain{% endif %}" src="{{heroImage.href}}" alt="{{page.title}}"{% if heroImage.width %} width="{{heroImage.width}}" height="{{heroImage.height}}"{% endif %}>
       {% endif %}
       <header>
         <h1 class="page__title">{{page.title}}</h1>
