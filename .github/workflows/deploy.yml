@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  # sync-slop.yml starts this after it pushes, since pushes made with
+  # GITHUB_TOKEN don't trigger other workflows.
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:
