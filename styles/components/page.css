@@ -26,6 +26,12 @@
   box-shadow: 0 2px 12px var(--color-shadow);
 }
 
+/* hero.{jpg,png} images are often transparent cutouts, so skip the card look */
+.page__content > .page__hero-thumbnail--plain {
+  border-radius: 0;
+  box-shadow: none;
+}
+
 .page__description {
   padding: 10px 80px;
   opacity: 0.4;

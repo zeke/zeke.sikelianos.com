@@ -21,7 +21,7 @@ I was curious to try out Pangram, so tonight I signed up for an account and did 
 
 Pangram's [findings are accurate](https://github.com/zeke/slop-detector): it correctly identified the small handful of slop posts I published in the last few months, and even found the blobs of intermingled slop where I let an AI agent co-author parts of a post alongside me. 
 
-Of the {{ slop.totalWordsFormatted }} words on my site, **{{ slop.aiPercent }}% are slop**.
+Of the <span data-slop-ignore>{{ slop.totalWordsFormatted }}</span> words on my site, **<span data-slop-ignore>{{ slop.aiPercent }}</span>% are slop**.
 
 Here are the results:
 

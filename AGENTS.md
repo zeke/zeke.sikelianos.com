@@ -69,7 +69,7 @@ Every content page should have a `thumbnail.jpg` or `thumbnail.png` in its direc
 
 ## Hero images
 
-A page with `show_thumbnail: true` shows its thumbnail at the top of the page. If the page directory has a `hero.{jpg,png}`, `layout.html` shows that instead, while the homepage card and social image still use the thumbnail. Use this when the page header and the card need different images (e.g. a transparent graphic on the page, a photo on the card).
+A page with `show_thumbnail: true` shows its thumbnail at the top of the page. If the page directory has a `hero.{jpg,png}`, `layout.html` shows that instead, while the homepage card and social image still use the thumbnail. Hero images render without the thumbnail's shadow and rounded corners, so transparent cutouts work. Use this when the page header and the card need different images (e.g. a transparent graphic on the page, a photo on the card).
 
 ## OpenGraph images
 
