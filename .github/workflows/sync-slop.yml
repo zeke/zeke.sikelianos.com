@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   sync:
@@ -33,3 +34,7 @@ jobs:
           git add data/slop.json
           git commit -m "chore: sync slop detection results"
           git push
+          # Pushes made with GITHUB_TOKEN don't trigger deploy.yml, so start it directly.
+          gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -40,7 +40,7 @@ The project-detail footer follows the homepage's newest-first order, excluding u
 Every scanned page discloses how much of its prose was written by AI.
 
 - Source of truth is [zeke/slop-detector](https://github.com/zeke/slop-detector), which scans the live site with Pangram and commits per-page results.
-- `script/sync-slop` fetches its `results/latest.json` into `data/slop.json`. `.github/workflows/sync-slop.yml` runs it daily and commits changes, which triggers a deploy.
+- `script/sync-slop` fetches its `results/latest.json` into `data/slop.json`. `.github/workflows/sync-slop.yml` runs it daily, commits changes, and then starts `deploy.yml` itself (pushes made with `GITHUB_TOKEN` don't trigger other workflows).
 - `lib/slop.js` shapes that file for templates: a sorted `pages` list and a `byPath` lookup, with percentages precomputed. A page counts as AI-written at 5% or more combined AI + AI-assisted, since Pangram attributes a percent or two of some human posts to AI.
 - `layout.html` renders the indicator below the prose. Pages missing from `data/slop.json` get nothing.
 - The `/slop-detection` table is generated from the same data.
